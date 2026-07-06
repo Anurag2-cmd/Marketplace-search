@@ -1,0 +1,16 @@
+*.tfstate
+*.tfstate
+*.tfstate.*.backup
+tfplan
+.terraform/
+*.tfvars
+.aws/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.zip
+payload.json
+response.json
